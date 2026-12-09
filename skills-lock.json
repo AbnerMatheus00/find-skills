@@ -23,7 +23,7 @@
       "source": "Jakeschincariol/instagram-agent-skill",
       "sourceType": "github",
       "skillPath": "skills/ig-carousel/SKILL.md",
-      "computedHash": "de943e5720ea6e08c4aa0e56ed3f87994d83fae238105e3fe31acc68d8ff44f7"
+      "computedHash": "ff0328eff69007e6ae7fb5d9742263fed33ae611ebb50dde2946ff9462880c11"
     },
     "ig-comment": {
       "source": "Jakeschincariol/instagram-agent-skill",
@@ -59,7 +59,7 @@
       "source": "Jakeschincariol/instagram-agent-skill",
       "sourceType": "github",
       "skillPath": "skills/ig-reel/SKILL.md",
-      "computedHash": "fc0374ccc88485d999fa0e2dcd4c7c3932d6949e58008cb6e6f1c484015c5631"
+      "computedHash": "d8392a1b506f2f3f52e3761d4dc35e378497bc049dd83ec2c1673e2ef110d570"
     },
     "ig-reply": {
       "source": "Jakeschincariol/instagram-agent-skill",
